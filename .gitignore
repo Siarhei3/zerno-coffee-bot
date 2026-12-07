@@ -1,0 +1,17 @@
+# Секреты — никогда не в Git
+.env
+*key*
+*kee*
+
+# Python и виртуальное окружение
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Брони клиентов (личные данные)
+bookings.csv
+
+# Настройки IDE
+.idea/
+.vscode/
